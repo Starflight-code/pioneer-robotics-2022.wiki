@@ -5,7 +5,7 @@ This wiki is currently work in progress and may not be complete. If you have any
 ### main.cpp
 
 ### motors.cpp
-* [Motor_Class](https://github.com/Starflight-code/pioneer-robotics-2022/wiki/Motor_Class-in-motors.cpp)
+
 ### controls.cpp
 
 ### absolute_positioning.cpp
