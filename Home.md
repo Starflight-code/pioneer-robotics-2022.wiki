@@ -22,4 +22,7 @@ This wiki is currently work in progress and may not be complete. If you have any
 ***
 ### Functionality
 
+### Collaboration
+* Getting Started
+
 ### FAQ
